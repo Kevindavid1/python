@@ -1,0 +1,6 @@
+print("18 is right to vote age")
+age=int(input("enter your age:"))
+if age>=18:
+    print("eligible")
+else:
+    print("cannot vote")    
